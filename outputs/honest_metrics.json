@@ -1,0 +1,51 @@
+{
+  "split": {
+    "train_before": "2017-01-01",
+    "validation_before": "2017-07-01",
+    "n_train": 39950,
+    "n_valid": 9876,
+    "n_test": 13071
+  },
+  "threshold": 0.251,
+  "results": {
+    "notebook_style (random item split, leaky encoding)": {
+      "f1": 0.742,
+      "precision": 0.67,
+      "recall": 0.832,
+      "accuracy": 0.683
+    },
+    "honest: always predict late": {
+      "f1": 0.731,
+      "precision": 0.576,
+      "recall": 1.0,
+      "accuracy": 0.576
+    },
+    "honest: shipping-mode rule only": {
+      "f1": 0.671,
+      "precision": 0.89,
+      "recall": 0.539,
+      "accuracy": 0.696
+    },
+    "honest: XGBoost (time split, order level)": {
+      "f1": 0.749,
+      "precision": 0.613,
+      "recall": 0.963,
+      "accuracy": 0.629
+    }
+  },
+  "ranking": {
+    "roc_auc": 0.793,
+    "late_rate_all_test_orders": 0.576,
+    "late_rate_top_20pct_risk": 0.979
+  },
+  "top_features": {
+    "Days for shipment (scheduled)": 0.3109999895095825,
+    "Shipping Mode_Standard Class": 0.20000000298023224,
+    "Shipping Mode_First Class": 0.13600000739097595,
+    "Shipping Mode_Same Day": 0.09700000286102295,
+    "Shipping Mode_Second Class": 0.04100000113248825,
+    "order_hour": 0.01899999938905239,
+    "Order City_late_rate": 0.010999999940395355,
+    "Department Name_Fitness": 0.004999999888241291
+  }
+}

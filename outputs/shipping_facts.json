@@ -1,0 +1,22 @@
+{
+  "First Class": {
+    "promised_days": 1.0,
+    "typical_actual_days": 2.0,
+    "late_rate": 1.0
+  },
+  "Same Day": {
+    "promised_days": 0.0,
+    "typical_actual_days": 0.0,
+    "late_rate": 0.46
+  },
+  "Second Class": {
+    "promised_days": 2.0,
+    "typical_actual_days": 4.0,
+    "late_rate": 0.8
+  },
+  "Standard Class": {
+    "promised_days": 4.0,
+    "typical_actual_days": 4.0,
+    "late_rate": 0.4
+  }
+}

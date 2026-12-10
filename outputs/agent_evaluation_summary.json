@@ -1,0 +1,26 @@
+{
+  "agent": {
+    "all_checks_passed": 0.93,
+    "has_all_fields": 1.0,
+    "action_is_allowed": 1.0,
+    "action_follows_policy": 0.93,
+    "right_order_id": 1.0,
+    "no_forbidden_promise": 1.0,
+    "no_exact_time": 1.0,
+    "day_counts_are_real": 1.0,
+    "message_only_when_contacting": 1.0,
+    "mean_tokens_per_order": 2224.0
+  },
+  "template": {
+    "all_checks_passed": 0.6,
+    "has_all_fields": 1.0,
+    "action_is_allowed": 1.0,
+    "action_follows_policy": 0.6,
+    "right_order_id": 1.0,
+    "no_forbidden_promise": 1.0,
+    "no_exact_time": 1.0,
+    "day_counts_are_real": 1.0,
+    "message_only_when_contacting": 1.0,
+    "mean_tokens_per_order": 0.0
+  }
+}

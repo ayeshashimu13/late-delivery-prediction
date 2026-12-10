@@ -1,0 +1,10 @@
+.env
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+archive/*.csv
+outputs/*.joblib
+outputs/orders_history.csv
+outputs/test_orders_scored.csv
+outputs/decisions_log.csv
