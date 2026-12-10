@@ -67,7 +67,7 @@ Including "Days for shipping (real)" gave 100% accuracy — but this is data lea
 - **Techniques** — feature engineering, one-hot encoding, target encoding, threshold optimization, cross-validation, precision-recall analysis
 
 ## Dataset
-DataCo Global Supply Chain Dataset (180,519 order-item rows, 53 features) from Kaggle.
+DataCo Global Supply Chain Dataset (180,519 order-item rows, 53 features) from Kaggle: https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis. The data files are not stored in this repository.
 
 ## How to Run
 1. Download the dataset from Kaggle
